@@ -1,0 +1,20 @@
+{
+  "interface": {
+    "displayName": "Interview Magnet"
+  },
+  "name": "interview-magnet-plugin",
+  "plugins": [
+    {
+      "category": "Productivity",
+      "name": "interview-magnet",
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./codex",
+        "source": "local"
+      }
+    }
+  ]
+}
