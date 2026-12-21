@@ -30,7 +30,7 @@ The installer on the website adds this same plugin to Claude Code and Codex for 
 
 - `claude/`: the plugin for Claude Code. Its skills, and `engine.mcpb`, which tells Claude Code to start the installed engine at `~/.interview-magnet/engine/current/interview-magnet serve` (`interview-magnet.exe` on Windows). The bundle contains no program.
 - `codex/`: the same plugin for Codex. Codex can only start a program inside the plugin, so `launcher/start` (a shell script, macOS and Linux) and `launcher/start.exe` (Windows, built from `launcher/start.go`) start that same installed engine and do nothing else.
-- Both folders hold the same five skills: setup, run, review, settings and status.
+- Both folders hold the same seven skills: setup, run, review, settings, status, resume and interview.
 
 ## What it runs, sends and fetches
 

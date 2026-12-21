@@ -1,6 +1,6 @@
 ---
 name: setup
-description: Set up Interview Magnet for job searching in about an hour over nine steps that can be paused and resumed - sign in once in its browser, turn the resume and other work into confirmed facts and highlights, say which roles and pay are wanted, sharpen the resume and LinkedIn, and run a first search. Use when the person wants to start, set up, or redo their Interview Magnet profile.
+description: Set up Interview Magnet for job searching in about an hour over nine steps that can be paused and resumed. Sign in once in its browser, turn the resume and other work into confirmed facts and highlights, say which roles and pay are wanted, sharpen the resume and LinkedIn, and run a first search. Use when the person wants to start, set up, or redo their Interview Magnet profile.
 ---
 Call the `im` tool with `return im.status()`. If it is not activated, ask for the license key and call `im_act("license_activate", {key})`.
 Then load the playbook (`return im.playbook({name: "setup"})`) and follow it exactly.
